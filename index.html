@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sondeo inicial sobre el uso de la IA de Google</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Animaciones personalizadas */
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-fade-in-up {
+            animation: fadeInUp 0.6s ease-out forwards;
+        }
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+        .animate-spin-slow {
+            animation: spin 1.5s linear infinite;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased min-h-screen">
+
+    <!-- PANTALLA DEL FORMULARIO -->
+    <div id="formScreen" class="py-12 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-3xl mx-auto">
+            
+            <!-- Encabezado -->
+            <div class="text-center mb-10 animate-fade-in-up">
+                <div class="inline-flex items-center justify-center p-3 bg-indigo-100 rounded-full mb-4">
+                    <svg class="w-8 h-8 text-indigo-600" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"></path></svg>
+                </div>
+                <h1 class="text-4xl font-extrabold text-slate-900 tracking-tight mb-3">
+                    Sondeo inicial sobre el uso de la IA de Google
+                </h1>
+                <p class="text-lg text-slate-600 max-w-2xl mx-auto">
+                    ¡Te doy la bienvenida! Estás a punto de comenzar el curso de Inteligencia Artificial enfocado en el ecosistema de Google. Para que aproveches al máximo la formación, me gustaría hacerte unas breves preguntas. ¡Gracias por tu participación!
+                </p>
+            </div>
+
+            <!-- Formulario -->
+            <form id="surveyForm" class="space-y-8 animate-fade-in-up" style="animation-delay: 0.1s;">
+                
+                <!-- Sección 1 -->
+                <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6 md:p-8 transition-all hover:shadow-md">
+                    <h3 class="text-xl font-semibold text-slate-800 mb-4 flex items-center">
+                        <svg class="w-5 h-5 mr-3 text-indigo-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path></svg>
+                        1. Formación General
+                    </h3>
+                    <p class="text-slate-600 mb-4">¿Has realizado alguna formación sobre IA en los últimos 6 meses?</p>
+                    <div class="space-y-3">
+                        <label class="flex items-center p-3 border rounded-lg cursor-pointer hover:bg-slate-50 transition-colors">
+                            <input type="radio" name="q1" value="Sí" class="w-4 h-4 text-indigo-600 border-gray-300 focus:ring-indigo-500">
+                            <span class="ml-3 text-slate-700 font-medium">Sí</span>
+                        </label>
+                        <label class="flex items-center p-3 border rounded-lg cursor-pointer hover:bg-slate-50 transition-colors">
+                            <input type="radio" name="q1" value="No" class="w-4 h-4 text-indigo-600 border-gray-300 focus:ring-indigo-500">
+                            <span class="ml-3 text-slate-700 font-medium">No</span>
+                        </label>
+                        <label class="flex items-center p-3 border rounded-lg cursor-pointer hover:bg-slate-50 transition-colors">
+                            <input type="radio" name="q1" value="Estoy en ello" class="w-4 h-4 text-indigo-600 border-gray-300 focus:ring-indigo-500">
+                            <span class="ml-3 text-slate-700 font-medium">Estoy en ello</span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Sección 2 -->
+                <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6 md:p-8 transition-all hover:shadow-md">
+                    <h3 class="text-xl font-semibold text-slate-800 mb-4 flex items-center">
+                        <svg class="w-5 h-5 mr-3 text-indigo-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z"></path></svg>
+                        2. Formación Específica
+                    </h3>
+                    <p class="text-slate-600 mb-4">¿Has participado en alguna de mis sesiones o talleres formativos en los últimos 6 meses?</p>
+                    <div class="flex space-x-4">
+                        <label class="flex-1 flex items-center justify-center p-4 border rounded-lg cursor-pointer hover:bg-slate-50 transition-colors">
+                            <input type="radio" name="q2" value="Sí" class="w-4 h-4 text-indigo-600 border-gray-300 focus:ring-indigo-500">
+                            <span class="ml-3 text-slate-700 font-medium">Sí</span>
+                        </label>
+                        <label class="flex-1 flex items-center justify-center p-4 border rounded-lg cursor-pointer hover:bg-slate-50 transition-colors">
+                            <input type="radio" name="q2" value="No" class="w-4 h-4 text-indigo-600 border-gray-300 focus:ring-indigo-500">
+                            <span class="ml-3 text-slate-700 font-medium">No</span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Sección 3 -->
+                <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6 md:p-8 transition-all hover:shadow-md">
+                    <h3 class="text-xl font-semibold text-slate-800 mb-4 flex items-center">
+                        <svg class="w-5 h-5 mr-3 text-indigo-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                        3. Ecosistema Google
+                    </h3>
+                    <p class="text-slate-600 mb-6">¿Utilizas herramientas de IA de Google como Gemini o NotebookLM en tu labor docente? (1 = Nunca, 5 = A diario)</p>
+                    <div class="flex justify-between items-center max-w-md mx-auto">
+                        <label class="flex flex-col items-center cursor-pointer group">
+                            <input type="radio" name="q3" value="1" class="peer sr-only">
+                            <div class="w-12 h-12 rounded-full flex items-center justify-center text-lg font-bold transition-all duration-200 bg-slate-100 text-slate-500 peer-checked:bg-indigo-600 peer-checked:text-white peer-checked:shadow-lg peer-checked:scale-110 group-hover:bg-indigo-100 group-hover:text-indigo-600">1</div>
+                        </label>
+                        <label class="flex flex-col items-center cursor-pointer group">
+                            <input type="radio" name="q3" value="2" class="peer sr-only">
+                            <div class="w-12 h-12 rounded-full flex items-center justify-center text-lg font-bold transition-all duration-200 bg-slate-100 text-slate-500 peer-checked:bg-indigo-600 peer-checked:text-white peer-checked:shadow-lg peer-checked:scale-110 group-hover:bg-indigo-100 group-hover:text-indigo-600">2</div>
+                        </label>
+                        <label class="flex flex-col items-center cursor-pointer group">
+                            <input type="radio" name="q3" value="3" class="peer sr-only">
+                            <div class="w-12 h-12 rounded-full flex items-center justify-center text-lg font-bold transition-all duration-200 bg-slate-100 text-slate-500 peer-checked:bg-indigo-600 peer-checked:text-white peer-checked:shadow-lg peer-checked:scale-110 group-hover:bg-indigo-100 group-hover:text-indigo-600">3</div>
+                        </label>
+                        <label class="flex flex-col items-center cursor-pointer group">
+                            <input type="radio" name="q3" value="4" class="peer sr-only">
+                            <div class="w-12 h-12 rounded-full flex items-center justify-center text-lg font-bold transition-all duration-200 bg-slate-100 text-slate-500 peer-checked:bg-indigo-600 peer-checked:text-white peer-checked:shadow-lg peer-checked:scale-110 group-hover:bg-indigo-100 group-hover:text-indigo-600">4</div>
+                        </label>
+                        <label class="flex flex-col items-center cursor-pointer group">
+                            <input type="radio" name="q3" value="5" class="peer sr-only">
+                            <div class="w-12 h-12 rounded-full flex items-center justify-center text-lg font-bold transition-all duration-200 bg-slate-100 text-slate-500 peer-checked:bg-indigo-600 peer-checked:text-white peer-checked:shadow-lg peer-checked:scale-110 group-hover:bg-indigo-100 group-hover:text-indigo-600">5</div>
+                        </label>
+                    </div>
+                    <div class="flex justify-between max-w-md mx-auto mt-2 text-xs text-slate-500 font-medium px-2">
+                        <span>Nunca</span>
+                        <span>A diario</span>
+                    </div>
+                </div>
+
+                <!-- Sección 4 -->
+                <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6 md:p-8 transition-all hover:shadow-md">
+                    <h3 class="text-xl font-semibold text-slate-800 mb-4 flex items-center">
+                        <svg class="w-5 h-5 mr-3 text-indigo-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path></svg>
+                        4. Frecuencia de Uso
+                    </h3>
+                    <p class="text-slate-600 mb-4">De media, ¿con qué frecuencia integras la IA en tu planificación o aula?</p>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                        <label class="flex items-center p-3 border rounded-lg cursor-pointer hover:bg-slate-50 transition-colors">
+                            <input type="radio" name="q4" value="Diariamente" class="w-4 h-4 text-indigo-600 border-gray-300 focus:ring-indigo-500">
+                            <span class="ml-3 text-slate-700 font-medium">Diariamente</span>
+                        </label>
+                        <label class="flex items-center p-3 border rounded-lg cursor-pointer hover:bg-slate-50 transition-colors">
+                            <input type="radio" name="q4" value="Semanalmente" class="w-4 h-4 text-indigo-600 border-gray-300 focus:ring-indigo-500">
+                            <span class="ml-3 text-slate-700 font-medium">Semanalmente</span>
+                        </label>
+                        <label class="flex items-center p-3 border rounded-lg cursor-pointer hover:bg-slate-50 transition-colors">
+                            <input type="radio" name="q4" value="Ocasionalmente" class="w-4 h-4 text-indigo-600 border-gray-300 focus:ring-indigo-500">
+                            <span class="ml-3 text-slate-700 font-medium">Ocasionalmente</span>
+                        </label>
+                        <label class="flex items-center p-3 border rounded-lg cursor-pointer hover:bg-slate-50 transition-colors">
+                            <input type="radio" name="q4" value="Todavía no la uso" class="w-4 h-4 text-indigo-600 border-gray-300 focus:ring-indigo-500">
+                            <span class="ml-3 text-slate-700 font-medium">Todavía no la uso</span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Sección 5 -->
+                <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6 md:p-8 transition-all hover:shadow-md">
+                    <h3 class="text-xl font-semibold text-slate-800 mb-4 flex items-center">
+                        <svg class="w-5 h-5 mr-3 text-indigo-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4"></path></svg>
+                        5. Finalidad Pedagógica
+                    </h3>
+                    <p class="text-slate-600 mb-4">¿Para qué uso principal empleas la IA? (Puedes seleccionar varias opciones)</p>
+                    <div class="space-y-3" id="checkboxGroup">
+                        <label class="flex items-center p-3 border rounded-lg cursor-pointer hover:bg-slate-50 transition-colors">
+                            <input type="checkbox" name="q5" value="Creación de textos, unidades didácticas o guiones." class="w-5 h-5 text-indigo-600 border-gray-300 rounded focus:ring-indigo-500">
+                            <span class="ml-3 text-slate-700 font-medium">Creación de textos, unidades didácticas o guiones.</span>
+                        </label>
+                        <label class="flex items-center p-3 border rounded-lg cursor-pointer hover:bg-slate-50 transition-colors">
+                            <input type="checkbox" name="q5" value="Creación de materiales, actividades..." class="w-5 h-5 text-indigo-600 border-gray-300 rounded focus:ring-indigo-500">
+                            <span class="ml-3 text-slate-700 font-medium">Creación de materiales, actividades...</span>
+                        </label>
+                        <label class="flex items-center p-3 border rounded-lg cursor-pointer hover:bg-slate-50 transition-colors">
+                            <input type="checkbox" name="q5" value="Creación de exámenes, cuestionarios o quizzes." class="w-5 h-5 text-indigo-600 border-gray-300 rounded focus:ring-indigo-500">
+                            <span class="ml-3 text-slate-700 font-medium">Creación de exámenes, cuestionarios o quizzes.</span>
+                        </label>
+                        <label class="flex items-center p-3 border rounded-lg cursor-pointer hover:bg-slate-50 transition-colors">
+                            <input type="checkbox" name="q5" value="Atención a la diversidad, adaptaciones..." class="w-5 h-5 text-indigo-600 border-gray-300 rounded focus:ring-indigo-500">
+                            <span class="ml-3 text-slate-700 font-medium">Atención a la diversidad, adaptaciones...</span>
+                        </label>
+                        <label class="flex items-center p-3 border rounded-lg cursor-pointer hover:bg-slate-50 transition-colors">
+                            <input type="checkbox" name="q5" value="Inspiración para proyectos, dinámicas de grupo o actividades." class="w-5 h-5 text-indigo-600 border-gray-300 rounded focus:ring-indigo-500">
+                            <span class="ml-3 text-slate-700 font-medium">Inspiración para proyectos, dinámicas de grupo o actividades.</span>
+                        </label>
+                        <label class="flex items-center p-3 border rounded-lg cursor-pointer hover:bg-slate-50 transition-colors">
+                            <input type="checkbox" name="q5" value="Creación de imágenes, presentaciones o edición de vídeo." class="w-5 h-5 text-indigo-600 border-gray-300 rounded focus:ring-indigo-500">
+                            <span class="ml-3 text-slate-700 font-medium">Creación de imágenes, presentaciones o edición de vídeo.</span>
+                        </label>
+                        <label class="flex items-center p-3 border rounded-lg cursor-pointer hover:bg-slate-50 transition-colors">
+                            <input type="checkbox" name="q5" value="Pulir textos, cambiar el tono de un escrito o traducir materiales" class="w-5 h-5 text-indigo-600 border-gray-300 rounded focus:ring-indigo-500">
+                            <span class="ml-3 text-slate-700 font-medium">Pulir textos, cambiar el tono de un escrito o traducir materiales</span>
+                        </label>
+                        <label class="flex items-center p-3 border rounded-lg cursor-pointer hover:bg-slate-50 transition-colors">
+                            <input type="checkbox" name="q5" value="Gestión de calendario, redacción de correos, actas de reuniones..." class="w-5 h-5 text-indigo-600 border-gray-300 rounded focus:ring-indigo-500">
+                            <span class="ml-3 text-slate-700 font-medium">Gestión de calendario, redacción de correos, actas de reuniones...</span>
+                        </label>
+                        <label class="flex items-center p-3 border rounded-lg cursor-pointer hover:bg-slate-50 transition-colors">
+                            <input type="checkbox" name="q5" value="Tareas administrativas" class="w-5 h-5 text-indigo-600 border-gray-300 rounded focus:ring-indigo-500">
+                            <span class="ml-3 text-slate-700 font-medium">Tareas administrativas</span>
+                        </label>
+                        <label class="flex items-center p-3 border rounded-lg cursor-pointer hover:bg-slate-50 transition-colors">
+                            <input type="checkbox" name="q5" value="Otros" class="w-5 h-5 text-indigo-600 border-gray-300 rounded focus:ring-indigo-500">
+                            <span class="ml-3 text-slate-700 font-medium">Otros</span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Botón de Envío -->
+                <div class="pt-8 pb-12 text-center">
+                    <h2 class="text-4xl font-black text-indigo-600 mb-6 tracking-wide">¡GRACIAS!</h2>
+                    <button id="submitBtn" type="submit" disabled class="w-full flex items-center justify-center px-8 py-4 border border-transparent text-lg font-bold rounded-xl text-white transition-all duration-300 bg-slate-300 cursor-not-allowed">
+                        <span id="submitText">ENVIAR</span>
+                        <svg id="submitIcon" class="ml-2 w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8"></path></svg>
+                        <svg id="spinnerIcon" class="ml-2 w-5 h-5 hidden animate-spin-slow" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"></path></svg>
+                    </button>
+                </div>
+
+            </form>
+        </div>
+    </div>
+
+    <!-- PANTALLA DE ÉXITO (Oculta por defecto) -->
+    <div id="successScreen" class="hidden min-h-screen flex items-center justify-center p-6 animate-fade-in-up">
+        <div class="max-w-xl w-full bg-white rounded-2xl shadow-xl p-10 text-center border border-slate-100">
+            <svg class="w-20 h-20 text-indigo-600 mx-auto mb-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"></path></svg>
+            <h2 class="text-3xl font-bold text-slate-900 mb-4">¡Gracias por tu participación!</h2>
+            <p class="text-lg text-slate-600 mb-8">
+                Tus respuestas han sido registradas y son fundamentales para adaptar esta formación a las necesidades reales de nuestro claustro. ¡Comencemos a explorar el potencial de la IA juntos!
+            </p>
+            <div class="bg-indigo-50 rounded-lg p-6 text-left border border-indigo-100">
+                <h3 class="font-semibold text-indigo-900 mb-3">Resumen de tu perfil:</h3>
+                <ul class="space-y-2 text-sm text-indigo-800">
+                    <li><span class="font-bold">Formación reciente:</span> <span id="resQ1"></span></li>
+                    <li><span class="font-bold">Formación con Alberto:</span> <span id="resQ2"></span></li>
+                    <li><span class="font-bold">Uso Ecosistema Google:</span> <span id="resQ3"></span></li>
+                    <li><span class="font-bold">Frecuencia:</span> <span id="resQ4"></span></li>
+                    <li><span class="font-bold">Usos principales:</span> <span id="resQ5"></span></li>
+                </ul>
+            </div>
+            <button onclick="window.location.reload()" class="mt-8 text-indigo-600 hover:text-indigo-800 font-medium underline transition-colors">
+                Volver al inicio
+            </button>
+        </div>
+    </div>
+
+    <!-- LÓGICA DE JAVASCRIPT -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const form = document.getElementById('surveyForm');
+            const submitBtn = document.getElementById('submitBtn');
+            const submitText = document.getElementById('submitText');
+            const submitIcon = document.getElementById('submitIcon');
+            const spinnerIcon = document.getElementById('spinnerIcon');
+            const formScreen = document.getElementById('formScreen');
+            const successScreen = document.getElementById('successScreen');
+
+            const checkFormValidity = () => {
+                const formData = new FormData(form);
+                const q1 = formData.get('q1');
+                const q2 = formData.get('q2');
+                const q3 = formData.get('q3');
+                const q4 = formData.get('q4');
+                const q5 = formData.getAll('q5'); 
+
+                const isValid = q1 && q2 && q3 && q4 && q5.length > 0;
+
+                if (isValid) {
+                    submitBtn.disabled = false;
+                    submitBtn.className = "w-full flex items-center justify-center px-8 py-4 border border-transparent text-lg font-bold rounded-xl text-white transition-all duration-300 bg-indigo-600 hover:bg-indigo-700 shadow-lg hover:shadow-indigo-500/30";
+                } else {
+                    submitBtn.disabled = true;
+                    submitBtn.className = "w-full flex items-center justify-center px-8 py-4 border border-transparent text-lg font-bold rounded-xl text-white transition-all duration-300 bg-slate-300 cursor-not-allowed";
+                }
+                return isValid;
+            };
+
+            form.addEventListener('change', checkFormValidity);
+
+            form.addEventListener('submit', async (e) => {
+                e.preventDefault();
+                
+                if (!checkFormValidity()) return;
+
+                submitBtn.disabled = true;
+                submitText.textContent = "ENVIANDO...";
+                submitIcon.classList.add('hidden');
+                spinnerIcon.classList.remove('hidden');
+
+                const formData = new FormData(form);
+                const dataPayload = {
+                    q1: formData.get('q1'),
+                    q2: formData.get('q2'),
+                    q3: formData.get('q3'),
+                    q4: formData.get('q4'),
+                    q5: formData.getAll('q5')
+                };
+
+                const scriptURL = 'https://script.google.com/macros/s/AKfycby8JDVqNlYj8IcKgWFSsWMgk1zXQVd8oDWTbOQkd3_VwzOMhwmKWmYLiWJxExaNNGPI9Q/exec';
+                
+                try {
+                    await fetch(scriptURL, {
+                        method: 'POST',
+                        mode: 'no-cors',
+                        headers: {
+                            'Content-Type': 'application/json'
+                        },
+                        body: JSON.stringify(dataPayload)
+                    });
+                } catch (error) {
+                    console.error('Error enviando los datos:', error);
+                } finally {
+                    formScreen.classList.add('hidden');
+                    successScreen.classList.remove('hidden');
+                    successScreen.classList.add('flex'); 
+
+                    document.getElementById('resQ1').textContent = dataPayload.q1;
+                    document.getElementById('resQ2').textContent = dataPayload.q2;
+                    document.getElementById('resQ3').textContent = `Nivel ${dataPayload.q3}`;
+                    document.getElementById('resQ4').textContent = dataPayload.q4;
+                    document.getElementById('resQ5').textContent = dataPayload.q5.join(', ');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
